@@ -11,7 +11,7 @@
 > **Developer SDK & Quickstart**: [docs/quickstart.md](docs/quickstart.md) | [docs/datasets.md](docs/datasets.md)  
 > **Real-Vehicle CAN Benchmark (comma2k19)**:
 > - **Ingested Frames**: **39,668 TX / 39,668 RX (1:1 Seq Match EQUAL)** (10-Minute Continuous Real-World CAN Soak)
-> - **False Positive Rate**: **0 회 (PASS)** | **Latency**: **1.598 ms Mean / 3.114 ms P99 / 15.661 ms Max** (Target `<= 50.0 ms`)
+> - **False Positive Rate**: **0 (PASS)** | **Latency**: **1.598 ms Mean / 3.114 ms P99 / 15.661 ms Max** (Target `<= 50.0 ms`)
 > - **Fault Trapping Rate**: **4/4 (100.0%)** (AUTOSAR CRC: 3.03 ms, Alive Skip: 2.21 ms, Starvation: 63.19 ms, SIGSEGV: 62.44 ms)
 > - **Detailed Report & Run Logs**: [`_reports/real_data_report_2026-11-11.md`](_reports/real_data_report_2026-11-11.md) | [`_reports/real_data_soak_run.log`](_reports/real_data_soak_run.log) | [`_reports/sdk_examples_run.log`](_reports/sdk_examples_run.log)
 >
@@ -24,7 +24,7 @@
 > - **QNX Native `_IO_NOTIFY` & `slog2`**: Event-driven `iofunc_notify` / `ionotify`wakeup replacing 5 ms bridge polling, plus `slog2` (`slogger_t`) logging across `resmgr`, `watcher`, and `bridge`
 > - **Anti-Rollover Slew-Rate Limiting & E-STOP Braking**: **250 deg/s Ramped Steering**, **100%/s Throttle**, **25.0 km/h/s E-STOP braking deceleration** with `0 km/h` Reset interlock
 > - **Microkernel Scheduling**: Configures **SCHED_SPORADIC (Pri 50/15, 3ms/10ms)** with **SCHED_FIFO (Pri 50)** fallback + `DCMD_SAFEPULSE_SYNC_EDGE`
-> - **Verification Status**: `73a0d3b` passed **12/12 Automated E2E Gates** ([`_reports/final_evaluation_report_2026-11-11.md`](_reports/final_evaluation_report_2026-11-11.md)); live QEMU runtime re-verification after `4ee966b` + per-ECU/profile/`_IO_NOTIFY`/`slog2` upgrades is **pending (`[UNVERIFIED — 보류 중]`)**
+> - **Verification Status**: `73a0d3b` passed **12/12 Automated E2E Gates** ([`_reports/final_evaluation_report_2026-11-11.md`](_reports/final_evaluation_report_2026-11-11.md)); live QEMU runtime re-verification after `4ee966b` + per-ECU/profile/`_IO_NOTIFY`/`slog2` upgrades is **pending (`[UNVERIFIED — Pending]`)**
 > - **Official Video Demonstration (YouTube)**: [https://youtu.be/00Ga395L078](https://youtu.be/00Ga395L078) (1m 31s, 1080p, Official English Narration)
 
 ---
