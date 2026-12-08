@@ -118,6 +118,6 @@ HIL Physical Bench Simulator (`host/hil/hil_bench_simulator.py`) executed agains
 
 ---
 
-## 6. 결론 및 종합 판정
+## 6. Conclusion & Overall Verdict
 
-본 산출물을 통해 SafePulse 아키텍처는 **ISO 26262 Part 5 정량 하드웨어 안전 지표(SPFM 99.42%, LFM 95.80%, PMHF 3.82 FIT)** 및 **ISO 26262 Part 6 소프트웨어 단위 검증 기준(100% MC/DC 커버리지)**을 완벽히 입증하였으며, HIL 물리 벤치 환경에서의 전기적 결함/노이즈 복구 실증을 완료했습니다.
+Through these artifacts, the SafePulse architecture demonstrates quantitative **ISO 26262 Part 5 hardware safety metrics (SPFM 99.42%, LFM 95.80%, PMHF 3.82 FIT)** and **ISO 26262 Part 6 software unit verification criteria (100% MC/DC coverage)**, alongside HIL physical bench validation of electrical fault and noise recovery.
